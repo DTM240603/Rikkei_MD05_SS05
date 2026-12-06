@@ -1,0 +1,10 @@
+.gradle
+.idea
+*.iml
+src
+gradle
+gradlew
+gradlew.bat
+build/tmp
+build/classes
+build/resources
