@@ -1,0 +1,2 @@
+# File chứa mật khẩu thật - KHÔNG đẩy lên Git
+.env
